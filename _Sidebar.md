@@ -4,7 +4,7 @@
 - [🚀 Guide de démarrage](Guide-Demarrage)
 - [⚙️ Installation & Configuration](Configuration)
 - [📖 Lexique des fonctionnalités](Lexique)
-  - [☀️ SolarPipeline](SolarPipeline)
+  - [☀️ SolarForge](SolarForge)
   - [🎬 RenderManager](RenderManager)
   - [🧰 SkyTools](SkyTools)
   - [🌈 QuickLookDev](QuickLookDev)
