@@ -1,7 +1,5 @@
 > Specifies the nature of the USD output. This tool allows you to configure USD exports or renders.
 
----
-
 ### Parameters:
 
 #### 1. **Export Type**
