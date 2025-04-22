@@ -12,5 +12,16 @@
       <li><a href="ForgeSubmit">Forge Forge Submit</a></li>
     </ul>
     </details>
-  - [🔥 skyForge](SkyForgeTools)
+    
+    - <details>
+    <summary><a href="SkyForgeTools">🔥 skyForge</a></summary>
+    <ul>
+      <li><a href="ConvertSharpEdge">Convert Sharp Edge </a></li>
+      <li><a href="PatchFace">Patch Face</a></li>
+      <li><a href="PatchPen">Patch Pen</a></li>
+      <li><a href="PolyPen">PolyPen</a></li>
+      <li><a href="CurveRebuild">Curve Rebuild</a></li>
+    </ul>
+    </details>
+
 - [❓ FAQ](FAQ)
