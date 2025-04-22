@@ -11,3 +11,6 @@
 
 4. **Access SkyForge Desktop:**
     - You will find the SkyForge desktop in the current desktop list.
+    
+    ![image](https://github.com/user-attachments/assets/629a89fd-8a30-45d0-b5a9-65a0aa5199ae)
+
