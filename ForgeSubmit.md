@@ -1,7 +1,5 @@
 > Manages publishing and batch exports. This tool allows you to select the contexts to export (assets, shots, etc.) and configure batch rendering, with the option to clone certain tasks for parallel processing.
 
----
-
 ### Parameters:
 
 #### 1. **Select Outputs**
