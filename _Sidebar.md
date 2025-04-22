@@ -12,11 +12,6 @@
     - [📤 forge_collect](forge_collect)
     - [✅ forge_submit](forge_submit)
   </details>
-  - [🎬 RenderManager](RenderManager)
-  - [🧰 SkyTools](SkyTools)
-  - [🌈 QuickLookDev](QuickLookDev)
-  - [🌀 RadialMenu](RadialMenu)
-  - [🧭 ContextualShelf](ContextualShelf)
-  - [📁 VersionControl](VersionControl)
+
 - [📦 Structure des fichiers](Structure)
 - [❓ FAQ](FAQ)
