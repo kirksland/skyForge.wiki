@@ -19,8 +19,8 @@ Configure les paramètres globaux du projet. Cet outil permet de sélectionner l
 
 #### 3. **Render Settings**
 - **Description :** Définit les paramètres de rendu à partir d'un fichier de configuration `karmarenderSetup`. Ce paramètre permet de configurer rapidement les options de rendu pour le projet.
-- **Valeur par défaut :** Aucune (doit être définie par l'utilisateur)
-- **Exemple d'utilisation :** Utilisez ce paramètre pour charger un ensemble de paramètres de rendu prédéfinis, par exemple, pour des rendus de haute qualité ou des prévisualisations rapides.
+
+- **Exemple d'utilisation :** Utilisez ce paramètre pour charger un ensemble de paramètres de rendu, AOVs, sampling, camera ect...
 
 ---
 
