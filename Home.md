@@ -1,7 +1,14 @@
 # <img src="https://github.com/user-attachments/assets/8a27262e-1a6c-4996-a2f9-f4de05513044" width="24" style="vertical-align: middle;"/> Skyforge
 # Documentation de **SkyForge**
 
-**SkyForge** est un ensemble d’outils pour Houdini conçu autour de trois axes principaux :    ![SkyForge](https://github.com/user-attachments/assets/15b1629e-6564-4d1a-a66e-67c7c0f6e0b9)
+**SkyForge** est un ensemble d’outils pour Houdini conçu autour de trois axes principaux : 
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/15b1629e-6564-4d1a-a66e-67c7c0f6e0b9" alt="SkyForge" />
+</p>
+
+---
+
 
 ---
 
