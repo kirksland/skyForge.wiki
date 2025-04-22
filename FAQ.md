@@ -59,3 +59,11 @@ versioning, multitâche, exports batch par shot, et gestion de départements son
 Oui, chaque outil SkyForge est documenté individuellement dans son onglet *Help*,  ainsi qu'ici même  
 avec des infos sur les paramètres, les raccourcis clavier, et le comportement dans le viewport.
 </details>
+
+---
+
+<details>
+<summary><strong>Où peut-on suivre le développement du projet ?</strong></summary>
+
+Une page [Notion](https://important-gram-ba3.notion.site/13b99e770c38808ea574c60db98e646d?v=1b399e770c3880d597b4000c6b47960e&pvs=74) a été créée pour suivre le développement du projet. Vous pouvez y accéder pour obtenir les dernières mises à jour, les plans futurs, et les discussions en cours.
+</details>
