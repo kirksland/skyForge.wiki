@@ -1,25 +1,17 @@
-
-
-**Description :**
-
-Spécifie la nature de la sortie USD. Cet outil permet de configurer des exports USD, ou des rendu.
+> Specifies the nature of the USD output. This tool allows you to configure USD exports or renders.
 
 ---
 
-### Paramètres :
+### Parameters:
 
 #### 1. **Export Type**
-- **Description :** Détermine le type de sortie, soit un rendu, soit un fichier USD. Ce paramètre est essentiel pour spécifier si vous souhaitez générer des fichiers USD ou configurer des rendus.
-- **Valeurs possibles :** Rendu, USD
+- **Description:** Determines the type of output, either a render or a USD file. This parameter is essential for specifying whether you want to generate USD files or configure renders.
+- **Possible Values:** Render, USD
 
 #### 2. **Overwrite Output**
-- **Description :** Spécifie le nom de la sortie. Ce paramètre permet de définir un nom personnalisé pour la sortie, ce qui est utile pour organiser et identifier facilement les fichiers générés.
-- **Valeur par défaut :** `$OS`
-
+- **Description:** Specifies the output name. This parameter allows you to define a custom name for the output, which is useful for organizing and easily identifying the generated files.
+- **Default Value:** $OS
 
 #### 3. **Render Overwrite**
-- **Description :** Modifie les paramètres de rendu. Ce paramètre permet d'ajuster les configurations spécifiques au rendu, telles que la qualité, la résolution, et d'autres options de rendu.
-- **Valeurs possibles :** Paramètres spécifiques au rendu (par exemple, qualité, résolution, etc.)
-
-
-
+- **Description:** Modifies render settings. This parameter allows you to adjust render-specific configurations, such as quality, resolution, and other render options.
+- **Possible Values:** Render-specific settings (e.g., quality, resolution, etc.)
