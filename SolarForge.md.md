@@ -1,1 +1,0 @@
-SolarForge is an in-house Solaris pipeline  designed to streamline multi-shot workflows, USD department layers, version control, and overall work organizatio
