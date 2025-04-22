@@ -56,6 +56,6 @@ versioning, multitâche, exports batch par shot, et gestion de départements son
 <details>
 <summary><strong>Y a-t-il une documentation pour chaque outil ?</strong></summary>
 
-Oui, chaque outil SkyForge est documenté individuellement dans son onglet *Help*,  
+Oui, chaque outil SkyForge est documenté individuellement dans son onglet *Help*,  ainsi qu'ici même  
 avec des infos sur les paramètres, les raccourcis clavier, et le comportement dans le viewport.
 </details>
