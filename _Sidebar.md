@@ -1,7 +1,7 @@
 # 📚 Documentation Skyforge
 
 - [🏠 Accueil](Home)
-- [🚀 Guide de démarrage](Guide-Demarrage)
+- [🚀 Overview](Overview)
 - [⚙️ Installation & Configuration](Configuration)
 - [📖 Lexique des fonctionnalités](Lexique)
   - [☀️ SolarForge](SolarForge)
