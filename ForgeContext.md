@@ -1,7 +1,5 @@
 > Defines the work context. This tool allows you to select the current asset, assembly, or shot, specify whether you're working on an individual model or a larger composition, and import existing assets already linked to this context.
 
----
-
 ### Parameters:
 
 #### 1. **Select Context**
