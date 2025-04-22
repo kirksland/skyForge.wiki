@@ -1,7 +1,9 @@
 ## 📤 forge_output
 
 **Description :**
-Spécifie la nature de la sortie USD. Cet outil permet de configurer des exports USD (assets, layers, shots, etc.), ou des rendu (Karma, Redshift, etc.).
+
+Spécifie la nature de la sortie USD. Cet outil permet de configurer des exports USD, ou des rendu.
+
 ---
 
 ### Paramètres :
