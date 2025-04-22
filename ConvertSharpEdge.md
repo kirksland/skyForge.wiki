@@ -1,4 +1,5 @@
-> Identifies and groups all sharp edges in a model, generating primitives to represent these edges. These primitives serve as guides for the PatchFace tool, helping to reconstruct faces with optimal topology.
+> Identifies and groups sharp edges in a model, creating primitives that guide the PatchFace tool for optimal face reconstruction.
+
 
 ### Parameters:
 
