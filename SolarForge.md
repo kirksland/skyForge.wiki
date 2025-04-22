@@ -1,4 +1,3 @@
-![Capture d'écran 2025-04-22 142115](https://github.com/user-attachments/assets/e2b1377e-d0a5-4d55-8e78-56ca077bb00d)
 ## 🌞 SolarForge
 
 **SolarForge** est un pipeline Solaris interne conçu pour simplifier la production multi-shots, structurer les layers USD par département, gérer les versions, et organiser efficacement le travail en équipe.
@@ -42,3 +41,6 @@ Centralise tous les outputs générés :
 Gère la publication et les exports par batch :
 - sélectionne les contextes à exporter (assets, shots, etc.),
 - configure les batchs de rendu, avec possibilité de cloner certaines tâches pour les paralléliser.
+
+
+![Capture d'écran 2025-04-22 142115](https://github.com/user-attachments/assets/e2b1377e-d0a5-4d55-8e78-56ca077bb00d)
