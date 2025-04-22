@@ -36,9 +36,6 @@ SkyForge repose sur deux éléments principaux pour t’offrir un workflow fluid
    - **Manipulation directe dans le viewport** : Chaque outil de SkyForge a son propre **Viewer State** qui te permet d’interagir directement avec la géométrie et les paramètres.
    - **Raccourcis clavier et gestes souris** : Les interactions sont pensées pour être aussi fluides que possible, en optimisant la rapidité de ton travail.
 
-### ⚙️ **Configuration des raccourcis et des menus**
-
-Tu peux facilement configurer tes raccourcis clavier et adapter les menus à ton propre flux de travail. C’est flexible, pour que tu puisses l’adapter à tes habitudes de travail.
 
 
 
