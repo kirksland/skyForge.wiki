@@ -1,7 +1,5 @@
 > Configures the global project settings. This tool allows you to select the active department, define general rendering options, and serves as the entry point to initialize the work context.
 
----
-
 ### Parameters:
 
 #### 1. **Reload Project**
