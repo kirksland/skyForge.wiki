@@ -5,7 +5,7 @@
   - <details>
     <summary><a href="SolarForge">☀️ SolarForge</a></summary>
     <ul>
-      <li><a href="sous-lien-1">Sous-lien 1</a></li>
+      <li><a href="ForgeBase">Forge Base 1</a></li>
       <li><a href="sous-lien-2">Sous-lien 2</a></li>
       <li><a href="sous-lien-3">Sous-lien 3</a></li>
     </ul>
