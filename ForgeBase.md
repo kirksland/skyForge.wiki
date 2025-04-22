@@ -1,4 +1,3 @@
-## 🔧 forge_base
 
 **Description :**
 Configure les paramètres globaux du projet. Cet outil permet de sélectionner le département actif, de définir les options générales de rendu, et de servir de point d'entrée pour initialiser le contexte de travail.
