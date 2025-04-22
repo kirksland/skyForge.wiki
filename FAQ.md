@@ -21,15 +21,6 @@ Une compatibilité partielle avec les versions antérieures est possible, mais n
 ---
 
 <details>
-<summary><strong>Est-ce que SkyForge remplace les nodes de base d’Houdini ?</strong></summary>
-
-Non. SkyForge ne remplace rien : il complète Houdini avec des outils personnalisés, conçus pour s'intégrer au fonctionnement natif du logiciel.  
-Tu peux utiliser autant les nodes d’origine que ceux de SkyForge selon ton workflow.
-</details>
-
----
-
-<details>
 <summary><strong>Où trouver les menus et outils SkyForge dans l’interface ?</strong></summary>
 
 SkyForge ajoute :
