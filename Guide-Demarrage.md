@@ -1,7 +1,5 @@
 ## ❓ Pourquoi SkyForge ?
 
-**Un plugin né de la frustration (et de beaucoup de clics inutiles)**
-
 Travailler dans Houdini, surtout avec **Solaris/USD**, peut rapidement devenir lourd quand :
 
 - Tu dois constamment changer de contexte entre le **viewport**, le **network view**, et les **paramètres**.
