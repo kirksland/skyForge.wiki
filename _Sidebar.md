@@ -12,5 +12,5 @@
       <li><a href="ForgeSubmit">Forge Forge Submit</a></li>
     </ul>
     </details>
-  - [🧮 Sop Context](SopContex)
+  - [🔥 SkyForge](Sky Forge)
 - [❓ FAQ](FAQ)
