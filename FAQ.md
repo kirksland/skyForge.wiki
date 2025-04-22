@@ -33,7 +33,7 @@ Tu peux utiliser autant les nodes d’origine que ceux de SkyForge selon ton wor
 <summary><strong>Où trouver les menus et outils SkyForge dans l’interface ?</strong></summary>
 
 SkyForge ajoute :
-- un menu **linéaire** accessible avec TAB, filtré pour ne montrer que les outils SkyForge,
+- un menu **linéaire** accessible avec F4, filtré pour ne montrer que les outils SkyForge,
 - un ou plusieurs **menus radiaux**, contextuels dans le viewport,
 - des **Viewer States** déclenchés automatiquement quand un outil SkyForge est actif.
 
@@ -45,9 +45,10 @@ Tu peux configurer ces comportements dans les préférences SkyForge.
 <details>
 <summary><strong>Peut-on ajouter ses propres outils dans les menus SkyForge ?</strong></summary>
 
-Pas pour le moment.  
-Mais c’est une piste envisagée pour les versions futures, en gardant l’idée d’un système modulaire.
+Oui, dans une certaine mesure.  
+Les OTLs ne sont pas verrouillés, donc tu peux modifier les fichiers, les compléter ou les adapter à tes besoins.  
 </details>
+
 
 ---
 
