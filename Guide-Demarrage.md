@@ -1,34 +1,3 @@
-Voici un fichier README.md pour SkyForge qui reprend tout ce que tu as mentionné, dans un style accessible et professionnel :
-
----
-
-# SkyForge - Optimiser ton Workflow Houdini
-
-## 🧭 Présentation générale
-
-SkyForge repose sur deux principes simples :
-
-- **Éliminer les connexions manuelles entre les nodes.**
-- **Simplifier la recherche de paramètres.**
-
-Pour ça, on a développé deux systèmes complémentaires :
-
-### 1. 📋 **Menus personnalisés**
-
-- **Menu linéaire** : Fonctionne comme le menu natif de Houdini (TAB), mais il affiche uniquement les outils SkyForge.
-  ➜ Idéal pour rester concentré sur ton workflow personnalisé.
-
-- **Menus radiaux** : Permettent de naviguer visuellement entre les nodes, de modifier des paramètres ou de lancer des outils, directement sous ta souris.
-  ➜ Plus rapide, plus intuitif.
-
-### 2. 🎮 **Viewer States interactifs**
-
-- Chaque outil SkyForge est associé à un **Viewer State dédié** qui te permet :
-  - D'utiliser des raccourcis clavier ou des gestes souris.
-  - De manipuler directement les paramètres ou la géométrie dans le viewport.
-  
----
-
 ## ❓ Pourquoi SkyForge ?
 
 **Un plugin né de la frustration (et de beaucoup de clics inutiles)**
