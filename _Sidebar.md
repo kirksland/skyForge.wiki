@@ -1,4 +1,4 @@
-- [📚 Documentation Skyforge](Home)
+- [🏠 Home](Home)
 - [🚀 Overview](Overview)
 - [⚙️ Installation & Configuration](Configuration)
 # 📖 Lexique des fonctionnalités
