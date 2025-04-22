@@ -1,4 +1,4 @@
-## 📦 forge_collect
+
 
 **Description :**
 Centralise tous les outputs générés. Cet outil permet de visualiser les exports créés depuis les nœuds `forge_output` et sert de point de regroupement avant le traitement final.
