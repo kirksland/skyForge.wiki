@@ -1,7 +1,7 @@
 
 
-**Description :**
-Gère la publication et les exports par batch. Cet outil permet de sélectionner les contextes à exporter (assets, shots, etc.) et de configurer les batchs de rendu, avec la possibilité de cloner certaines tâches pour les paralléliser.
+
+> Gère la publication et les exports par batch. Cet outil permet de sélectionner les contextes à exporter (assets, shots, etc.) et de configurer les batchs de rendu, avec la possibilité de cloner certaines tâches pour les paralléliser.
 
 ---
 
