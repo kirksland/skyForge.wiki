@@ -1,7 +1,30 @@
 # <img src="https://github.com/user-attachments/assets/8a27262e-1a6c-4996-a2f9-f4de05513044" width="24" style="vertical-align: middle;"/> Skyforge
 
-Bienvenue dans la doc officielle de **Skyforge**, une boîte à outils pensée pour booster ta productivité, structurer tes projets Solaris, et faciliter la vie des artistes et TDs dans Houdini.
+SkyForge est un ensemble d’outils pour Houdini conçu autour de trois axes principaux :
 
-Ce plugin est modulable, intuitif, et conçu pour les workflows modernes en USD.
+Améliorer l’ergonomie et l’interaction dans l’interface
+SkyForge propose des menus personnalisés, des viewer states interactifs et divers outils pour :
+
+Réduire la friction entre les contextes (viewport, paramètres, network view),
+
+Rendre les interactions plus directes et accessibles sous la souris,
+
+Alléger l’arborescence des nodes et automatiser certaines connexions.
+
+Faciliter les étapes de modélisation et de retopologie
+Une série d’outils pratiques vient accélérer la création et l’édition de géométrie, tout en intégrant des workflows compatibles avec le viewport et les gestures.
+
+Structurer un pipeline basé sur Solaris et USD
+La seconde partie de SkyForge est dédiée à l’organisation de projets complexes, avec :
+
+Un système de versioning intégré,
+
+La gestion de multitâches sur des assets ou shots,
+
+Le rendu ou l’export USD en batch multi-shot,
+
+Des outils de gestion par département pour structurer le travail en équipe.
+
+SkyForge ne cherche pas à réinventer Houdini, mais à en fluidifier l’usage au quotidien — que ce soit pour un utilisateur solo ou dans le cadre d’un pipeline plus vaste.
 ![SkyForge](https://github.com/user-attachments/assets/15b1629e-6564-4d1a-a66e-67c7c0f6e0b9)
 
