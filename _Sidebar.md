@@ -12,11 +12,5 @@
       <li><a href="ForgeSubmit">Forge Forge Submit</a></li>
     </ul>
     </details>
-  - [🎬 RenderManager](RenderManager)
-  - [🧰 SkyTools](SkyTools)
-  - [🌈 QuickLookDev](QuickLookDev)
-  - [🌀 RadialMenu](RadialMenu)
-  - [🧭 ContextualShelf](ContextualShelf)
-  - [📁 VersionControl](VersionControl)
-- [📦 Structure des fichiers](Structure)
+  - [🧮 Sop Context](SopContex)
 - [❓ FAQ](FAQ)
