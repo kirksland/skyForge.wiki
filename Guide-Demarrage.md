@@ -10,8 +10,6 @@ Travailler dans Houdini, surtout avec **Solaris/USD**, peut rapidement devenir l
 
 ---
 
-### 🚀 **SkyForge est là pour ça**
-
 Avec SkyForge, on a voulu :
 
 - **Réduire la friction entre les contextes de travail** (viewer ↔ network ↔ paramètres),
@@ -32,7 +30,7 @@ SkyForge, c’est pas juste une collection de nodes — c’est une philosophie 
 SkyForge repose sur deux éléments principaux pour t’offrir un workflow fluide et intuitif :
 
 1. **Menus personnalisés**  
-   - **Menu linéaire** : Appuie sur **TAB**, et accède directement à une liste de tes outils SkyForge. C’est rapide et épuré.
+   - **Menu linéaire** : Appuie sur **F4**, et accède directement à une liste de tes outils SkyForge. C’est rapide et épuré.
    - **Menus radiaux** : Utilise des raccourcis ou gestes souris pour accéder à des outils spécifiques ou manipuler des paramètres directement sous ta souris. Plus de perte de temps, tout est à portée de main.
 
 2. **Viewer States interactifs**  
