@@ -47,7 +47,5 @@ Tu peux facilement configurer tes raccourcis clavier et adapter les menus à ton
 
 SkyForge te permet de travailler plus rapidement, plus intelligemment et de façon plus fluide dans Houdini. Il est conçu pour réduire les frictions entre les différents contextes de travail et rendre l'interaction avec ton environnement aussi fluide et intuitive que possible.
 
-Si tu veux **gagner du temps**, **réduire les clics inutiles**, et surtout **garder ton espace de travail clean**, alors SkyForge est fait pour toi.
-
 ---
 
