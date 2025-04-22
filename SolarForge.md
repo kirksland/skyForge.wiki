@@ -1,8 +1,9 @@
-## 🌞 SolarForge
+## ☀️ SolarForge
 
-**SolarForge** est un pipeline Solaris interne conçu pour simplifier la production multi-shots, structurer les layers USD par département, gérer les versions, et organiser efficacement le travail en équipe.
+SolarForge is an in-house Solaris pipeline designed to streamline multi-shot production, structure USD layers by department, manage versions, and efficiently organize teamwork.
 
-Il repose sur cinq nœuds principaux :
+It is built around five main nodes:
+
 
 <li><a href="ForgeBase">Forge Base </a></li>
       <li><a href="ForgeContext">Forge Context</a></li>
