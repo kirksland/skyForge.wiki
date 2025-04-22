@@ -1,20 +1,14 @@
-
-
-
-> Gère la publication et les exports par batch. Cet outil permet de sélectionner les contextes à exporter (assets, shots, etc.) et de configurer les batchs de rendu, avec la possibilité de cloner certaines tâches pour les paralléliser.
+> Manages publishing and batch exports. This tool allows you to select the contexts to export (assets, shots, etc.) and configure batch rendering, with the option to clone certain tasks for parallel processing.
 
 ---
 
-### Paramètres :
+### Parameters:
 
 #### 1. **Select Outputs**
-- **Description :** Ouvre une fenêtre de dialogue pour sélectionner les outputs désirés. Ce paramètre permet de choisir spécifiquement quels fichiers ou rendus doivent être exportés.
+- **Description:** Opens a dialog window to select the desired outputs. This parameter allows you to specifically choose which files or renders should be exported.
 
 #### 2. **Switch Preview**
-- **Description :** Bascule vers la branche de prévisualisation. Ce paramètre permet de visualiser rapidement les résultats avant de procéder à l'export final, facilitant ainsi les ajustements nécessaires.
-
+- **Description:** Switches to the preview branch. This parameter allows you to quickly view results before proceeding with the final export, making it easier to make necessary adjustments.
 
 #### 3. **Save to Disc**
-- **Description :** Enregistre les fichiers ou les rendus sur le disque. Ce paramètre permet de sauvegarder les outputs sélectionnés dans un emplacement spécifique, garantissant ainsi leur disponibilité pour les étapes suivantes du pipeline.
-
-
+- **Description:** Saves the selected files or renders to disk. This parameter allows you to store the chosen outputs in a specific location, ensuring their availability for subsequent steps in the pipeline.
