@@ -4,7 +4,7 @@
 # 📖 Lexique des fonctionnalités
 
 <details>
-<summary><strong>☀️ SolarForge</strong></summary>
+<summary><a href="SolarForge"><strong>☀️ SolarForge</strong></a></summary>
 
 - [Forge Base](ForgeBase)
 - [Forge Context](ForgeContext)
