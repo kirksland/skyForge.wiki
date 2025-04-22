@@ -4,8 +4,7 @@
 <summary><strong>Comment installer SkyForge ?</strong></summary>
 
 SkyForge est fourni sous forme de package Houdini.  
-Il suffit de le déposer dans ton répertoire `packages`, ou de référencer le dossier dans un fichier `.json` personnalisé.  
-Une page d’installation détaillée est disponible dans cette documentation.
+Il suffit de le déposer dans ton répertoire `packages`. Une page d’installation détaillée est disponible dans cette documentation.
 </details>
 
 ---
