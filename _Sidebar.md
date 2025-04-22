@@ -12,5 +12,5 @@
       <li><a href="ForgeSubmit">Forge Forge Submit</a></li>
     </ul>
     </details>
-  - [🔥 SkyForge](Sky Forge)
+  - [🔥 SkyForge](SkyForge)
 - [❓ FAQ](FAQ)
