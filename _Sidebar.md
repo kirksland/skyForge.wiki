@@ -2,8 +2,8 @@
 - [🚀 Overview](Overview)
 - [⚙️ Installation & Configuration](Configuration)
 
-### 📖 Features
----
+## 📖 Features
+
 <details>
 <summary><a href="SolarForge"><strong>☀️ SolarForge</strong></a></summary>
 
