@@ -3,7 +3,6 @@
 Travailler dans Houdini, surtout avec **Solaris/USD**, peut rapidement devenir lourd quand :
 
 - Tu dois constamment changer de contexte entre le **viewport**, le **network view**, et les **paramètres**.
-- Tu passes trop de temps à **rechercher un node**, un **paramètre**, ou une **option cachée**.
 - L’**arborescence des nodes** devient rapidement un vrai casse-tête, avec des spaghettis imbriqués et difficiles à maintenir.
 - Tu fais des **connexions manuelles** qui pourraient être automatisées.
 - Tu ressens un **manque de fluidité** dans l’interaction avec les nodes et les assets.
@@ -41,11 +40,6 @@ SkyForge repose sur deux éléments principaux pour t’offrir un workflow fluid
 
 Tu peux facilement configurer tes raccourcis clavier et adapter les menus à ton propre flux de travail. C’est flexible, pour que tu puisses l’adapter à tes habitudes de travail.
 
-
-
-## 💡 **En résumé :**
-
-SkyForge te permet de travailler plus rapidement, plus intelligemment et de façon plus fluide dans Houdini. Il est conçu pour réduire les frictions entre les différents contextes de travail et rendre l'interaction avec ton environnement aussi fluide et intuitive que possible.
 
 
 
