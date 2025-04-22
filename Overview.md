@@ -1,38 +1,30 @@
-## ❓ Pourquoi SkyForge ?
+## ❓ Why SkyForge?
 
-Travailler dans Houdini, surtout avec **Solaris/USD**, peut rapidement devenir lourd quand :
+Working in Houdini, especially with **Solaris/USD**, can quickly become cumbersome when:
 
-- Tu dois constamment changer de contexte entre le **viewport**, le **network view**, et les **paramètres**.
-- L’**arborescence des nodes** devient rapidement un vrai casse-tête, avec des spaghettis imbriqués et difficiles à maintenir.
-- Tu fais des **connexions manuelles** qui pourraient être automatisées.
-- Tu ressens un **manque de fluidité** dans l’interaction avec les nodes et les assets.
+- You constantly need to switch between the **viewport**, **network view**, and **parameters**.
+- The **node hierarchy** turns into a tangled mess of spaghetti that's hard to maintain.
+- You find yourself making **manual connections** that could be automated.
+- You experience a **lack of fluidity** when interacting with nodes and assets.
 
+With SkyForge, I aimed to:
 
+- **Reduce friction between different work contexts** (viewport ↔ network ↔ parameters).
+- **Make interactions more direct and intuitive** (via viewer states, radial menus, shortcuts...).
+- **Streamline and clarify the node hierarchy** in the Network View, with more intelligent nodes.
+- **Automate connections** or make them accessible through a simple interface.
+- And more broadly: **rethink Houdini's ergonomics** at the pipeline level.
 
-Avec SkyForge, j'ai voulu :
+## 🚀 **How Does It Work?**
 
-- **Réduire la friction entre les contextes de travail** (viewer ↔ network ↔ paramètres),
-- **Rendre les interactions plus directes et intuitives** (via viewer states, menus radiaux, raccourcis…),
-- **Alléger et clarifier l’arborescence** dans le Network View, avec des nodes plus intelligents,
-- **Automatiser les connexions**, ou les rendre accessibles via une interface simple,
-- Et plus globalement : **repenser l’ergonomie d’Houdini** à l’échelle du pipeline.
+### 🛠️ **Tools and Interface**
 
+SkyForge relies on two key components to provide you with a smooth and intuitive workflow:
 
-## 🚀 **Comment ça marche ?**
+1. **Custom Menus**
+   - **Linear Menu**: Press **F4** to quickly access a list of your SkyForge tools. It's fast and clean.
+   - **Radial Menus**: Use shortcuts or mouse gestures to access specific tools or manipulate parameters directly under your mouse. No more time wasted—everything is right at your fingertips.
 
-### 🛠️ **Les outils et l’interface**
-
-SkyForge repose sur deux éléments principaux pour t’offrir un workflow fluide et intuitif :
-
-1. **Menus personnalisés**  
-   - **Menu linéaire** : Appuie sur **F4**, et accède directement à une liste de tes outils SkyForge. C’est rapide et épuré.
-   - **Menus radiaux** : Utilise des raccourcis ou gestes souris pour accéder à des outils spécifiques ou manipuler des paramètres directement sous ta souris. Plus de perte de temps, tout est à portée de main.
-
-2. **Viewer States contextuel**  
-   - **Manipulation directe dans le viewport** : Chaque outil de SkyForge a son propre **Viewer State** qui te permet d’interagir directement avec la géométrie et les paramètres.
-   - **Raccourcis clavier et gestes souris** : Les interactions sont pensées pour être aussi fluides que possible, en optimisant la rapidité de ton travail.
-
-
-
-
-
+2. **Contextual Viewer States**
+   - **Direct Manipulation in the Viewport**: Each SkyForge tool comes with its own **Viewer State**, enabling you to interact directly with geometry and parameters.
+   - **Keyboard Shortcuts and Mouse Gestures**: Interactions are designed to be as fluid as possible, optimizing the speed of your work.
