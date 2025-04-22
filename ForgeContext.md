@@ -1,4 +1,4 @@
-## 🔧 forge_context
+
 
 **Description :**
 Définit le contexte de travail. Cet outil permet de sélectionner l’asset, l’assemblage ou le shot en cours, d'indiquer si l’on travaille sur un modèle individuel ou une composition plus large, et d'importer les assets existants déjà liés à ce contexte.
