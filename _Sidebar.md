@@ -1,7 +1,7 @@
 - [🏠 Home](Home)
 - [🚀 Overview](Overview)
 - [⚙️ Installation & Configuration](Configuration)
-# 📖 Lexique des fonctionnalités
+### 📖 Features
 
 <details>
 <summary><a href="SolarForge"><strong>☀️ SolarForge</strong></a></summary>
