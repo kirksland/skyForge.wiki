@@ -5,9 +5,10 @@
   - <details>
     <summary><a href="SolarForge">☀️ SolarForge</a></summary>
     <ul>
-      <li><a href="ForgeBase">Forge Base 1</a></li>
-      <li><a href="sous-lien-2">Sous-lien 2</a></li>
-      <li><a href="sous-lien-3">Sous-lien 3</a></li>
+      <li><a href="ForgeBase">Forge Base </a></li>
+      <li><a href="ForgeContext">Forge Context</a></li>
+      <li><a href="ForgeOutput">Forge Output Output</a></li>
+      <li><a href="ForgeCollect">Forge Collect Output</a></li>
     </ul>
     </details>
   - [🎬 RenderManager](RenderManager)
