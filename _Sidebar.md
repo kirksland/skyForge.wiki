@@ -37,28 +37,10 @@
 </details>
 
 <details>
-<summary><strong>🌈 QuickLookDev</strong></summary>
-
-- [LookDev Setup](LookDevSetup)
-- [Color Checker](ColorChecker)
-- [Material Presets](MaterialPresets)
-
-</details>
-
-<details>
 <summary><strong>🧭 ContextualShelf</strong></summary>
 
 - [Shelf Binding](ShelfBinding)
 - [Dynamic Hotkeys](DynamicHotkeys)
-
-</details>
-
-<details>
-<summary><strong>📁 VersionControl</strong></summary>
-
-- [Snapshot System](SnapshotSystem)
-- [Git Integration](GitIntegration)
-- [History Browser](HistoryBrowser)
 
 </details>
 
