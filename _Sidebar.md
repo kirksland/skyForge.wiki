@@ -12,7 +12,6 @@
 - [Forge Output](ForgeOutput)
 - [Forge Collect](ForgeCollect)
 - [Forge Submit](ForgeSubmit)
---
 - [Forge Variant](forgeVariant)
 </details>
 
