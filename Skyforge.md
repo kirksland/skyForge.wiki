@@ -8,12 +8,15 @@ Developed with the goal of preserving Houdini's procedural power for hard surfac
 
 ## Overview
 
-In large-scale productions, it is common to repeat similar import and export operations, or to manually replicate lighting setups across multiple modeling or shading contexts. Forge streamlines these workflows by providing a unified and automated environment.
 
-With Forge, artists can manage multiple assets simultaneously within a clean and structured context. For example, a modeler responsible for several props can configure a single scene, set up a turntable once, and have it automatically applied to all objects within the context. This approach ensures consistency across tasks while maintaining an organized hierarchy.
+SkyForge relies on two key components to provide you with a smooth and intuitive workflow:
 
-Batch management is also a core feature of Forge. Exports and renders can be processed collectively, reducing manual repetition and minimizing errors. Each output is versioned automatically, and detailed logs are generated for every export, including information such as the date, user, asset, and shot.
+1. **Custom Menus**
+   - **Linear Menu**: Press **F4** to quickly access a list of your SkyForge tools. It's fast and clean.
+   - **Radial Menus**: Use shortcuts or mouse gestures to access specific tools or manipulate parameters directly under your mouse. No more time wasted—everything is right at your fingertips.
 
-Forge is designed to enhance team collaboration by promoting reusable setups, automating repetitive processes, and providing robust tracking for project assets. It helps ensure that production pipelines remain efficient, consistent, and scalable, even as project complexity grows.
+2. **Contextual Viewer States**
+   - **Direct Manipulation in the Viewport**: Each SkyForge tool comes with its own **Viewer State**, enabling you to interact directly with geometry and parameters.
+   - **Keyboard Shortcuts and Mouse Gestures**: Interactions are designed to be as fluid as possible, optimizing the speed of your work.
 
 
