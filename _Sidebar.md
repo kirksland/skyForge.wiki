@@ -16,33 +16,11 @@
 </details>
 
 <details>
-<summary><strong>🔥 SkyForge Tools</strong></summary>
+<summary><a href="Skyforge"><strong>☀️ SkyForge</strong></a></summary>
 
-- [Convert Sharp Edge](ConvertSharpEdge)
-- [Patch Face](PatchFace)
-- [Patch Pen](PatchPen)
-- [PolyPen](PolyPen)
-- [Curve Rebuild](CurveRebuild)
+- [SkyForge](SkyforgeSop)
 
 </details>
 
-<details>
-<summary><strong>🧰 Forge Solver</strong></summary>
-
-- [Transform Value](TransformValue)
-- [Breack Down](BreackDown)
-- [Ocean Setup](OceanSetup)
-- [Wood Fracture](WoodFracture)
-- [Wind Ground](WindGround)
-- [Wind Ground](WindGround)
-</details>
-
-<details>
-<summary><strong>🧭 ContextualShelf</strong></summary>
-
-- [Shelf Binding](ShelfBinding)
-- [Dynamic Hotkeys](DynamicHotkeys)
-
-</details>
 
 - [❓ FAQ](FAQ)
